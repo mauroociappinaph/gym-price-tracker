@@ -1,0 +1,55 @@
+# Configuración de gimnasios a monitorear en Mar del Plata
+# SOLO INSTAGRAM - Scraping de perfiles públicos
+
+gyms:
+  # SportClub Mar del Plata
+  - name: "SportClub"
+    url: null
+    instagram: "sportclub"
+    scraper_type: "instagram"
+
+  # BIGG Fitness Mar del Plata
+  - name: "BIGG"
+    url: null
+    instagram: "bigg.fit"
+    scraper_type: "instagram"
+
+  # Gym Atlantis Mar del Plata
+  - name: "Gym Atlantis"
+    url: null
+    instagram: "gymatlantismdp"
+    scraper_type: "instagram"
+
+  # Smart Center Gym Mar del Plata
+  - name: "Smart Center Gym"
+    url: null
+    instagram: "smartcentergym"
+    scraper_type: "instagram"
+
+  # Megatlon Mar del Plata
+  - name: "Megatlon"
+    url: null
+    instagram: "megatlon"
+    scraper_type: "instagram"
+
+# INSTRUCCIONES PARA AGREGAR NUEVOS GIMNASIOS:
+#
+# 1. Copia uno de los ejemplos anteriores
+# 2. Modifica los campos:
+#    - name: Nombre del gimnasio (único)
+#    - url: null (no se usa para Instagram)
+#    - instagram: Usuario de Instagram (sin @)
+#    - scraper_type: "instagram"
+#
+# 3. El scraper buscará precios en:
+#    - Bio del perfil
+#    - Links externos en la bio
+#    - Posts públicos (si están disponibles)
+#
+# 4. Prueba con un solo gimnasio primero antes de agregar más
+#
+# GIMNASIOS ADICIONALES EN MAR DEL PLATA (para agregar):
+# - Nasser Gym → @nassergym (si existe)
+# - Vitalite Gimnasios → @vitalitegym (si existe)
+# - Gimnasio Marplatense → buscar en Instagram
+# - Gym Flex → buscar en Instagram

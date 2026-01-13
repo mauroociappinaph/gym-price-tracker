@@ -1,0 +1,34 @@
+version: '3.8'
+
+services:
+  gym-tracker:
+    build: .
+    container_name: gym-price-tracker
+
+    # Variables de entorno
+    environment:
+      - DATA_DIR=/app/data
+      - LOGS_DIR=/app/logs
+      - SCRAPER_TIMEOUT=30
+      - SCRAPER_RETRY_ATTEMPTS=3
+      - SCRAPER_DELAY_SECONDS=2
+      - DEBUG_MODE=false
+
+    # Volúmenes para persistencia
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - ./config:/app/config:ro  # Read-only
+
+    # Política de reinicio (útil para schedulers)
+    restart: "no"
+
+    # Recursos (opcional, ajustar según necesidad)
+    deploy:
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 256M
+        reservations:
+          cpus: '0.25'
+          memory: 128M
